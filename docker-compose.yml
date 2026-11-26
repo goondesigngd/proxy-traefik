@@ -18,7 +18,8 @@ services:
     networks:
       proxy:
         aliases:
-          - sequence-backend.localhost
+          - sequenceweb-backend.localhost
+          - sequenceweb-frontend.localhost
           - painel-cliente-goon.localhost
           - estofadostreviso.localhost
 
